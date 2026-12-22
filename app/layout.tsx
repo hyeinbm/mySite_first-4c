@@ -1,10 +1,10 @@
 import { Analytics } from '@vercel/analytics/next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import { Noto_Sans_KR, Noto_Serif_KR } from 'next/font/google'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
-const geist = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
-const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
+const notoSans = Noto_Sans_KR({ weight: ['400', '500', '600', '700', '800', '900'], preload: false, variable: '--font-noto-sans' })
+const notoSerif = Noto_Serif_KR({ weight: ['400', '500', '600', '700'], preload: false, variable: '--font-noto-serif' })
 
 export const metadata: Metadata = {
   title: '오혜인 | Game Planner & Developer',
@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="ko" className="bg-background">
-      <body className={`${geist.variable} ${geistMono.variable} antialiased`}>
+      <body className={`${notoSans.variable} ${notoSerif.variable} font-sans antialiased`}>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

@@ -12,9 +12,9 @@
   --color-muted: var(--soft);
   --color-muted-foreground: var(--muted-ink);
   --color-border: var(--line);
-  --font-sans: 'Geist', 'Geist Fallback';
-  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
-  --font-serif: 'Geist', 'Geist Fallback';
+  --font-sans: var(--font-noto-sans), sans-serif;
+  --font-mono: var(--font-noto-sans), sans-serif;
+  --font-serif: var(--font-noto-serif), serif;
 }
 
 :root {
@@ -24,6 +24,9 @@
   --accent: #4F46E5;
   --mint: #D9F3E8;
   --amber: #F5D58A;
+  --font-sans: var(--font-noto-sans), sans-serif;
+  --font-mono: var(--font-noto-sans), sans-serif;
+  --font-serif: var(--font-noto-serif), serif;
   --soft: color-mix(in srgb, var(--ink) 4%, var(--paper));
   --muted-ink: color-mix(in srgb, var(--ink) 63%, var(--paper));
   --line: color-mix(in srgb, var(--ink) 12%, transparent);
@@ -32,7 +35,9 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; background: var(--paper); }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-sans), sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-noto-sans), sans-serif; -webkit-font-smoothing: antialiased; }
+.font-sans, .font-mono { font-family: var(--font-noto-sans), sans-serif; }
+.font-serif { font-family: var(--font-noto-serif), serif; }
 ::selection { background: var(--accent); color: var(--paper); }
 a { color: inherit; text-decoration: none; }
 button { color: inherit; font: inherit; cursor: pointer; }

@@ -12,7 +12,7 @@ keywords:
 school: 서울여자대학교 디지털미디어학과
 education: "2024.03 ~ 재학 중 / 복수전공: 문예창작전공"
 value: 완벽한 계획보다 빠른 실행과 피드백을 통해 어제보다 나은 결과를 만들어냅니다.
-email: bamnun0915@gmail.com
+email: hyeinoh0915p@gmail.com
 instagram: '@hyein_oh05'
 instagramUrl: https://instagram.com/hyein_oh05
 skills:

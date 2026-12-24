@@ -70,7 +70,7 @@ export function ProjectGrid({ projects }: { projects: Project[] }) {
           <h3 className="mt-9 max-w-md text-balance font-serif text-2xl font-bold leading-tight tracking-[-0.04em] sm:text-3xl">{project.title}</h3>
           <p className="mt-3 line-clamp-2 max-w-lg text-sm leading-6 text-[var(--muted-ink)]">{project.summary}</p>
           <div className="mt-8 flex flex-wrap items-center gap-2">
-            {project.tools.map((tool) => <span key={tool} className="tag">{tool}</span>)}
+            {project.tools.map((tool) => <span key={tool} className="tag font-mono">{tool}</span>)}
             <span className="ml-auto inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent)]">자세히 보기 <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" /></span>
           </div>
         </button>
@@ -87,7 +87,7 @@ export function ProjectGrid({ projects }: { projects: Project[] }) {
           <div><p className="eyebrow">역할</p><p className="mt-2 text-sm font-medium">{selected.role}</p></div>
         </div>
         <p className="mt-6 text-sm leading-7 text-[var(--muted-ink)]">{selected.summary}</p>
-        <div className="mt-6"><p className="eyebrow">TOOLS</p><div className="mt-3 flex flex-wrap gap-2">{selected.tools.map((tool) => <span className="tag" key={tool}>{tool}</span>)}</div></div>
+        <div className="mt-6"><p className="eyebrow">TOOLS</p><div className="mt-3 flex flex-wrap gap-2">{selected.tools.map((tool) => <span className="tag font-mono" key={tool}>{tool}</span>)}</div></div>
         <div className="mt-6 rounded-xl bg-[var(--soft)] p-4"><p className="eyebrow">OUTCOME</p><p className="mt-2 text-sm font-semibold">{selected.outcome}</p></div>
       </section>
     </div>}
